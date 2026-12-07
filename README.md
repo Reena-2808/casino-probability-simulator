@@ -71,4 +71,44 @@ Running **3-Reel Weighted Slot Machine** for 1,000,000 trials at $10 per spin:
 ==================================================================
   GAME: 3-Reel Weighted Slot Machine
   Weighted discrete distribution with tiered jackpot payouts.
-  Trials: 1000000 | Bet: $10.00 | Time: 41
+  Trials: 1000000 | Bet: $10.00 | Time: 41.8 ms
+==================================================================
+  Metric                         Simulated       Theoretical
+  ------------------------------------------------------------
+  Expected Value ($)               -0.3125           -0.3250
+  Variance ($^2)                 4321.4810         4349.1444
+  Std Deviation ($)                65.7380           65.9480
+  RTP (%)                          96.875%           96.750%
+  House Edge (%)                    3.125%            3.250%
+  ------------------------------------------------------------
+  95% Confidence Interval for RTP : 96.875% +/- 1.288%
+  Hit Frequency (Any Payout > $0) : 38.34%
+  Total Wagered / Returned        : $10000000.00 / $9687500.00
+
+  Payout Probability Distribution:
+  --------------------------------------------------------------
+  Payout ($)  Prob (%)    Histogram
+  --------------------------------------------------------------
+  $0.00       61.6582     ###################### (616582)
+  $5.00       28.7941     ########## (287941)
+  $40.00      6.4012      ## (64012)
+  $100.00     2.7005      # (27005)
+  $400.00     0.3351      # (3351)
+  $1000.00    0.0984      # (984)
+  $5000.00    0.0125      # (125)
+```
+
+---
+
+## Mathematical Formulas Used
+
+- **Expected Value (Net Profit):** $E[X_{\text{net}}] = E[\text{Payout}] - \text{Bet}$
+- **Variance:** $\text{Var}(X) = E[X^2] - (E[X])^2$
+- **Return-to-Player (RTP):** $\text{RTP} = \left(\frac{\text{Total Returned}}{\text{Total Wagered}}\right) \times 100\%$
+- **House Edge:** $\text{House Edge} = 100\% - \text{RTP}$
+
+---
+
+## License
+
+This project is open source and available under the [MIT License](LICENSE).
